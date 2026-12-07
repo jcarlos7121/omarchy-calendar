@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "juanhinojo.calendar",
+  "name": "Calendar",
+  "version": "1.0.0",
+  "author": "juanhinojo",
+  "description": "Omarchy's clock and month grid, plus the day's Google Calendar events",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Calendar",
+    "description": "Clock with a calendar popup that lists each day's events",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}
