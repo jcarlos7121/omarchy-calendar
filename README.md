@@ -2,6 +2,8 @@
 
 Omarchy's clock and month grid, plus each day's calendar events, in the top bar.
 
+<img width="920" height="1228" alt="image" src="https://github.com/user-attachments/assets/0f77463a-d90d-4c71-b8a0-c4eed040aefa" />
+
 ## Install
 
 ```sh
